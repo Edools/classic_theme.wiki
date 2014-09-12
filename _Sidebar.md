@@ -2,13 +2,13 @@
 
 **[Setup](Setup)**
 
-**[Directory Structure](Directory_Structure)**
-
 **[Templates](Templates)**
 
 **[Schemas](Schemas)**
 
 **[Assets](Assets)**
+
+**[Directory Structure](Directory_Structure)**
 
 **[Deploy](Deploy)**
 
