@@ -10,4 +10,6 @@
 
 **[Assets](Assets)**
 
+**[Deploy](Deploy)**
+
 **[General Tips](General_Tips)**
