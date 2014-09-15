@@ -40,8 +40,8 @@ And you can use these new variables like this on your `home.html` template:
 
 ```html
 <section id="#slider">
-  <!-- render each item on your `top` list -->
   <ul>
+    <!-- render each item on your `top` list -->
     <li ng-repeat="course in top"> {{ course.title }} </li>
   </ul>
 </section>
