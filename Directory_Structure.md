@@ -1,5 +1,3 @@
-## Directory structure
-
 After cloning the repo, you will have the following files and folders inside your theme app:
 
 ```
