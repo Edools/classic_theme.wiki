@@ -45,4 +45,4 @@ When we created those links, we used the `school.home` and `school.course` value
 
 There are some states that can be accessed only by logged in users, like the `school.dashboard.enrollments`, that is the main page of student's dashboard and show all the courses that he's enrolled. 
 
-Click [here] to check the full list of states.
+Click [here](States) to check the full list of states.
