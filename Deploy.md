@@ -19,6 +19,6 @@ edools_deploy: {
 You just need to fill this config block with your own theme values, save the file, and run on your console:
 
 ```
-$ grunt deploy
+grunt deploy
 ```
 Your theme will be built and deployed in little time to your school's site.
