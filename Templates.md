@@ -37,7 +37,7 @@ And let's say you also want to create a link to the course's detail page, and th
 <a link-to="school.course({ courseId: schoolProduct.id })">Link to a course page</a>
 ```
 
-This way, it'll know what course page to go. This `link-to` directive is one of many you can use on your templates. Click [here] to check to full list.
+This way, it'll know what course page to go. This `link-to` directive is one of many you can use on your templates. Click [here](Directives) to check to full list.
 
 ### States
 
