@@ -1,5 +1,3 @@
-### General tips
-
 #### Styles
 
 You have full access to the `index.html`, so you can add new scripts and/or stylesheets.
