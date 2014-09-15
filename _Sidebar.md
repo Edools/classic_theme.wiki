@@ -8,8 +8,6 @@
 
 **[Assets](Assets)**
 
-**[Events](Events)**
-
 **[Directory Structure](Directory_Structure)**
 
 **[Deploy](Deploy)**
