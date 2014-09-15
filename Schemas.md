@@ -47,12 +47,14 @@ And you can use these new variables like this on your `home.html` template:
 </section>
 
 <section id="#highlights">
+  <!-- render each item on your `highlights` list -->
   <article ng-repeat="course in highlights">
     <h4>{{ course.title }}</h4>
   </article>
 </section>
 
 <section id="#all">
+  <!-- render each item on your `courses` list -->
   <article ng-repeat="course in courses">
     <h4>{{ course.title }}</h4>
   </article>
