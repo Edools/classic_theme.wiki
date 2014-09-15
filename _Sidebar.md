@@ -10,7 +10,7 @@
 
 **[Directory Structure](Directory_Structure)**
 
-**[Custom Pages](Custom_Pages)**
+**[Custom Pages](Custom-pages)**
 
 **[Deploy](Deploy)**
 
