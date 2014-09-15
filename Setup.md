@@ -7,9 +7,9 @@ To get a ready-to-go environment for a new school, start cloning this repository
 
 To develop a new theme you must have installed in your environment the following tools:
 
-- NodeJS
-- Grunt
-- Bower
+- [Node.js](http://nodejs.org/)
+- [Grunt](http://gruntjs.com/) - `npm install -g grunt-cli`
+- [Bower](http://bower.io/) - `npm install -g bower`
 
 With this tools installed, just start a new branch from `master` and run:
 
