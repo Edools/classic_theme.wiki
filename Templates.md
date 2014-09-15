@@ -41,6 +41,8 @@ This way, it'll know what course page to go. This `link-to` directive is one of 
 
 ### States
 
-When we created those links, we used the `school.home` and `school.course` values to indicate what pages we'd like to link. These are the states and they are the reference of pages for creating links. There are some states that can be accessed only by logged in users, like the `school.dashboard.enrollments`, that is the main page of student's dashboard and show all the courses that he's enrolled. 
+When we created those links, we used the `school.home` and `school.course` values to indicate what pages we'd like to link. These are the states and they are the reference of pages for creating links. 
+
+There are some states that can be accessed only by logged in users, like the `school.dashboard.enrollments`, that is the main page of student's dashboard and show all the courses that he's enrolled. 
 
 Click [here] to check the full list of states.
