@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[Changelog](Changelog)**
+
 **[Setup](Setup)**
 
 **[Templates](Templates)**
