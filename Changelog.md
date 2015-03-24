@@ -36,8 +36,6 @@
 
 ## 0.8.0-beta.10
 
-Complete diff: https://github.com/Edools/classic_theme/pull/41/files
-
 ### Styles
 * Changed SASS compilation tool from `grunt-libsass` to `grunt-sass` on `Gruntfile.js`
 * Added a `_custom_bootstrap.scss` file in `assets/styles` and imported it in `main.scss` so we could easily customize bootstrap styles
