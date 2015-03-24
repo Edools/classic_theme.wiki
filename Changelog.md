@@ -1,5 +1,5 @@
 ## 0.8.0-beta.12
-* Pagination directive is hidden if there's only one page
+* Pagination is hidden if there's only one page
 
 ## 0.8.0-beta.11
 
