@@ -1,3 +1,7 @@
+## 0.8.0-beta.13
+* Adding `back-button` directive, to go back to any previous history page
+* Adding a back button to `bulletin.html` page
+
 ## 0.8.0-beta.12
 * Pagination is hidden if there's only one page
 
