@@ -2,7 +2,11 @@
 - Pagination directive is hidden if there's only one page
 
 ## 0.8.0-beta.11
+
+### Styles
 - Added the file `layout/dashboard/bulletin` to hold the Bulletinboard feature styles
+
+### Templates
 - Removed every reference to `$loader.isLoading`. Now the way to hide some element while the data loads is the attribute `hide-on-load`, passing the loader name of the current page.
 - Changed the dashboard course consumption pages to be more customizable, with an HTML file for each state. Meaning that "course.html", "content.html" and the new "extraContents.html" now render a whole new page each one, so that they can be better modifiable than it was before.
 - Due to the previous change, some states have changed either:
