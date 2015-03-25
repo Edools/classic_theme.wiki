@@ -1,6 +1,26 @@
+## 0.8.0-beta.15
+* Fixed a bug on content tree where course modules would repeat themselves on tree root
+
+## 0.8.0-beta.14
+* Added `filterByForumCategory` filter available on `forums.html`. It works as the following example:
+  ```html
+  <!-- Fixed filter -->
+  <div ng-repeat="forum in forums | filterByForumCategory:'myCategory'">
+  // your markup
+  </div>
+
+  <!-- or with a function to trigger it -->
+  <button type="button" ng-click="selectCategory('myCategory')"></button>
+  <button type="button" ng-click="selectCategory('myCategory2')"></button>
+
+  <div ng-repeat="forum in forums | filterByForumCategory:selectedCategory">
+  // your markup
+  </div>
+  ```
+
 ## 0.8.0-beta.13
-* Adding `back-button` directive, to go back to any previous history page
-* Adding a back button to `bulletin.html` page
+* Added `back-button` directive, to go back to any previous history page
+* Added a back button to `bulletin.html` page
 
 ## 0.8.0-beta.12
 * Pagination is hidden if there's only one page
