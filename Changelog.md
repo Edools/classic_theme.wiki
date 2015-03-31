@@ -1,3 +1,21 @@
+## 0.8.0-beta.18
+* Added forum category filter by url. Now you can link to `school.forums.list` passing the `category` parameter. Example:
+  ```html
+  <!-- The url of this link will be: /forums?category=category1 -->
+  <a link-to="school.forums.list({ category: 'category1' })">Category 1</a>
+  ```
+
+## 0.8.0-beta.17
+* Fixed a price internationalization problem, where prices were shown like this `R$1,500.00` and should be shown like this `R$1.500,00`
+
+## 0.8.0-beta.16
+* Added `if-user` and `has-role` directives to control user flow. Examples:
+  ```html
+  <div if-user="collaborator">This is showed only if the user is a collaborator</div>
+
+  <div has-role="Administrador Geral">This is showed only if the user has a role with title "Administrador Geral"</div>
+  ```
+
 ## 0.8.0-beta.15
 * Fixed a bug on content tree where course modules would repeat themselves on tree root
 
