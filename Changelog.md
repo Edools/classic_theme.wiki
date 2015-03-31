@@ -13,10 +13,12 @@
 * Added `if-user` and `has-role` directives to control user flow. Examples:
 
   ```html
+  <!-- Possible values: "student" and "collaborator" -->
   <div if-user="collaborator">
     This is showed only if the user is a collaborator
   </div>
 
+  <!-- can receive any valid role title as argument -->
   <div has-role="Administrador Geral">
     This is showed only if the user has a role with title "Administrador Geral"
   </div>
