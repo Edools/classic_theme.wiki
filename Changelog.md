@@ -1,3 +1,11 @@
+## 0.8.0-beta.33
+* Added support for Wistia videos
+
+## 0.8.0-beta.31
+* Fixed content consumption stability bugs
+* Added `bulletins.html` template to show the student bulletin board of a specific course or path
+* On `content.html` and `extraContent.html` replaced the `<activity>` and `<media>` tags for a `<div ui-view></div>`, for when the student clicks on a lesson or an extraContent the state won't be refreshed and the content will load without reloading the whole content tree. On top of that, we added `media.html` template to hold the replaced tags and be loaded into the `ui-view` mentioned above.
+
 ## 0.8.0-beta.18
 * Added forum category filter by url. Now you can link to `school.forums.list` passing the `category` parameter. Example:
 
