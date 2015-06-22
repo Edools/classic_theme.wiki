@@ -1,3 +1,17 @@
+## 0.8.1
+* Now when sanitizing a HTML value, using `ed-bind-html` instead of `ng-bind-html`. It fixes a security bug with embeds
+
+## 0.8.0
+* Added the `Appfile.json` file, which describes what apps and versions you’re going to use on your theme
+* Removed the `edools-server` task from `Gruntfile.js` and added `connect` task with `edools-connect-middleware` instead, which requires your `theme_id` and `deploy_token`
+* Now using `grunt-sass` instead of `grunt-libsass` for SASS compilation
+* Removed domain name from `edools_deploy` task on `Gruntfile.js` and adding the `Appfile.json` content
+* Separating the `grunt-cdnify` tasks for `html` and `css`, since their urls should be built diferently
+* Removed `bower.json` dependency on `bootstrap-sass` and added `bootstrap-sass-official` 
+* Removed `params.json` file, since your params now come directly from production
+* Changed `edools-theme` version on index.html from `0.2.6` to `0.3.0`
+* Changed `ui-view="content"` to `ui-view="root"` at `layout.html`
+
 ## 0.8.0-beta.33
 * Added support for Wistia videos
 
