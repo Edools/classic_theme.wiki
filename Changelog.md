@@ -1,3 +1,13 @@
+## 0.8.1
+* Add the `Appfile.json` with its contents
+* At `Appfile.json`, change home version to `0.8.1-beta.1`
+* copy the last version of the Gruntfile from classic_theme and change the `theme_id` and `deploy_token` from the file
+* At `bower.json`, take out `"bootstrap-sass": "~3.0.2"` and `"compass-mixins": "~1.0.2"` from dependencies, and add `"compass-mixins": "~1.0.2"` and `"bootstrap-sass-official": "~3.3.1"` as dependencies (or simply change bower.json to last version)
+* At `package.json`, add `"edools-connect-middleware": "^0.1.0"` as devDependencies, `"grunt-contrib-connect": "^0.10.1"`, change `"grunt-contrib-imagemin"` to version `"^0.9.4"`, take out `"grunt-edools-server"` and `"grunt-libsass"` and change version of `"grunt-edools-deploy"` to `"^0.1.2"`, add `"grunt-sass": "^1.0.0"`, and add `"postinstall": "npm rebuild gulp-sass node-sass"` to the `"scripts"` (or simply change package.json to last version)
+* delete `params.json`
+* At index.html, change `edools-theme.min.js` to 0.3.0 version
+* change `ui-view="content"` to `ui-view="root"` at `layout.html`
+
 ## 0.8.0-beta.33
 * Added support for Wistia videos
 
