@@ -1,3 +1,7 @@
+## 0.8.2-beta.27
+* changing some style on `app/assets/styles/layout/forums/_question.scss`.
+* Adding some new html to make forum questions editable and erasable at `app/templates/forums/question.html`, with functions to apply with ng-click like `eraseAnswer(answer)`, `editAnswer(answer)` and `updateAnswer(answer)`.
+
 ## 0.8.2-beta.26
 * Adding google analytics remarketing new attributes to `ga-ecommerce-track`. Now there is an attribute `remarketing` that can be false or true, and an attribute `conversionId` that can receive the google analytics conversion ID.
 
