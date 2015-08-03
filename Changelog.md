@@ -1,3 +1,6 @@
+## 0.8.2-beta.26
+* Adding google analytics remarketing new attributes to `ga-ecommerce-track`. Now there is an attribute `remarketing` that can be false or true, and an attribute `conversionId` that can receive the google analytics conversion ID.
+
 ## 0.8.1
 * Now when sanitizing a HTML value, using `ed-bind-html` instead of `ng-bind-html`. It fixes a security bug with embeds
 
